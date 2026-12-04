@@ -39,7 +39,9 @@ async function getFact(){
 
     //logging the http response to the console
     console.log(responseObject);
+    content.innerText = responseObject.fact;
 }
+
 
 
 /* OPTIONAL PRACTICE: If you want more practice later, try retrieving data from a different api.
